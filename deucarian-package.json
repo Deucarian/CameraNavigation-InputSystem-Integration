@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.camera-navigation.input-system-integration",
-  "displayName": "Deucarian Camera Navigation Input System Integration",
+  "displayName": "KernKit Camera Navigation Input System Integration",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
