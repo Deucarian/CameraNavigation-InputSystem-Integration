@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.camera-navigation.input-system-integration",
   "version": "0.1.7",
-  "displayName": "Deucarian Camera Navigation Input System Integration",
-  "description": "Ready-to-use Unity Input System adapters and rig for Deucarian Orbit and Fly camera navigation.",
+  "displayName": "KernKit Camera Navigation Input System Integration",
+  "description": "Ready-to-use Unity Input System adapters and rig for the Orbit and Fly modes in KernKit Camera Navigation.",
   "unity": "2022.3",
   "author": {
     "name": "Deucarian"
@@ -12,7 +12,7 @@
     "url": "git+https://github.com/Deucarian/CameraNavigation-InputSystem-Integration.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "camera",
     "navigation",
     "orbit",

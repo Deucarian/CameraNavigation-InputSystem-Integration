@@ -1,10 +1,10 @@
-# Deucarian Camera Navigation Input System Integration
+# KernKit Camera Navigation Input System Integration
 
 ## What this is
 
 This package connects Unity's Input System to `com.deucarian.camera-navigation`.
 It provides configurable Orbit and Fly input sources plus a ready-to-use rig that
-drives the input-agnostic Deucarian controllers.
+drives the input-agnostic KernKit controllers.
 
 Package ID: `com.deucarian.camera-navigation.input-system-integration`
 
@@ -25,7 +25,7 @@ Current package version: `0.1.7`.
 ## Install
 
 Install the Camera Navigation core package and this integration through the
-Deucarian Package Installer. The integration also installs Unity Input System.
+KernKit Package Installer. The integration also installs Unity Input System.
 
 ## Quick start
 
